@@ -13,6 +13,6 @@
 - Statistics
 
 📫 Contact
-LinkedIn: (your LinkedIn link)
-Portfolio: (your website)
+LinkedIn: ([your LinkedIn link](https://www.linkedin.com/in/shahriar-sifat-b00672424/))
+Portfolio: ([your website](https://shahriar-sifat.netlify.app/))
 GitHub: https://github.com/Sh3fz
